@@ -4,3 +4,4 @@
 ### Resources
 
 * [Google Developers](https://developers.google.com/)
+* [GDG Wisdom](https://www.gitbook.com/book/gdg-wisdom/wisdom-2017/details)
